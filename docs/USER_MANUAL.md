@@ -11,12 +11,12 @@ Sign in on the **Login** page using any of the 6 role accounts below. Each accou
 
 | Role | Person / Name | Email | Password | Best Used For |
 |------|---------------|-------|----------|---------------|
-| **Super Admin** | Dr. Anbalagan M. | `superadmin@ksrevents.com` | `SuperAdmin@2026` | Full control across all events, budget approvals, and assigning user roles in **Settings**. |
-| **Event Admin** | Dr. Senthilkumar P. | `eventadmin@ksrevents.com` | `EventAdmin@2026` | Managing events, registrations, schedules, certificates, feedback, and vendors. |
-| **Zone Coordinator** | Murugan S. | `coordinator@ksrevents.com` | `Coordinator@2026` | Managing assigned event zones, stage logistics, checklists, and team members. |
-| **Volunteer** | Anbu R. | `volunteer@ksrevents.com` | `Volunteer@2026` | Front-desk attendee check-in, QR badge printing, and daily checklist tasks. |
-| **Guest Coordinator** | Divya K. | `guestcoord@ksrevents.com` | `GuestCoord@2026` | VIP guest hospitality, hotel rooms, dietary preferences, gift handovers, and pickups. |
-| **Viewer** | Priya D. | `viewer@ksrevents.com` | `Viewer@2026` | Read-only review of dashboards, schedules, analytics, feedback, and photo gallery. |
+| **Super Admin** | Dr. Anbalagan M. | `superadmin@buevents.com` | `SuperAdmin@2026` | Full control across all events, budget approvals, and assigning user roles in **Settings**. |
+| **Event Admin** | Dr. Senthilkumar P. | `eventadmin@buevents.com` | `EventAdmin@2026` | Managing events, registrations, schedules, certificates, feedback, and vendors. |
+| **Zone Coordinator** | Murugan S. | `coordinator@buevents.com` | `Coordinator@2026` | Managing assigned event zones, stage logistics, checklists, and team members. |
+| **Volunteer** | Anbu R. | `volunteer@buevents.com` | `Volunteer@2026` | Front-desk attendee check-in, QR badge printing, and daily checklist tasks. |
+| **Guest Coordinator** | Divya K. | `guestcoord@buevents.com` | `GuestCoord@2026` | VIP guest hospitality, hotel rooms, dietary preferences, gift handovers, and pickups. |
+| **Viewer** | Priya D. | `viewer@buevents.com` | `Viewer@2026` | Read-only review of dashboards, schedules, analytics, feedback, and photo gallery. |
 
 > **Tip:** Anyone who registers a new account on the **Sign Up** page automatically starts as a **Viewer** until a **Super Admin** upgrades their role in **Settings → Users & Roles**.
 
@@ -72,7 +72,7 @@ These pages can be shared directly with attendees, volunteers, or guests:
 
 ## 5. Suggested 5-Minute Client Demo Flow
 
-1. **Log in as Super Admin (`superadmin@ksrevents.com`):** Show **All Events**, open **TECHNOVA 2026 Dashboard**, point out live metrics & alerts, visit **Budget** (approve a pending expense), and open **Settings** to show role management.
-2. **Log in as Guest Coordinator (`guestcoord@ksrevents.com`):** Open **Notifications**, then **Guests** and **Travel** to show VIP hotel rooms, pickups, and gift handover tracking.
-3. **Log in as Volunteer (`volunteer@ksrevents.com`):** Open **Checklists**, **Registrations**, and **Badges** to show on-ground check-in readiness.
-4. **Log in as Viewer (`viewer@ksrevents.com`):** Show **Analytics**, **Feedback**, and **Media** to demonstrate executive reporting.
+1. **Log in as Super Admin (`superadmin@buevents.com`):** Show **All Events**, open **TECHNOVA 2026 Dashboard**, point out live metrics & alerts, visit **Budget** (approve a pending expense), and open **Settings** to show role management.
+2. **Log in as Guest Coordinator (`guestcoord@buevents.com`):** Open **Notifications**, then **Guests** and **Travel** to show VIP hotel rooms, pickups, and gift handover tracking.
+3. **Log in as Volunteer (`volunteer@buevents.com`):** Open **Checklists**, **Registrations**, and **Badges** to show on-ground check-in readiness.
+4. **Log in as Viewer (`viewer@buevents.com`):** Show **Analytics**, **Feedback**, and **Media** to demonstrate executive reporting.
