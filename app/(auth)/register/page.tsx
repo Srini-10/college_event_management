@@ -26,7 +26,7 @@ export default function RegisterPage() {
     setLoading(true)
     try {
       await registerWithEmail(data.email, data.password, data.displayName)
-      toast.success('Account created! Welcome to BU Events.')
+      toast.success('Account created! Welcome to Bharathiar University Events.')
       router.replace('/events')
     } catch (err: any) {
       toast.error(err.message || 'Registration failed')
@@ -65,7 +65,7 @@ export default function RegisterPage() {
           >
             <Building2 className="h-8 w-8 text-white" />
           </div>
-          <h1 className="text-2xl font-extrabold text-white tracking-tight">BU Events</h1>
+          <h1 className="text-2xl font-extrabold text-white tracking-tight">Bharathiar University Events</h1>
           <p className="text-blue-200/55 text-sm mt-1">Bharathiar University</p>
         </div>
 

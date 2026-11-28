@@ -2,7 +2,7 @@
  * Seed script — populates demo data for
  * "TECHNOVA 2026 – National Level Technical Symposium"
  *
- * Hosted by: Bharathiar University (BU), Maruthamalai Road,
+ * Hosted by: Bharathiar University, Maruthamalai Road,
  *            Coimbatore, Tamil Nadu – 641 046
  *
  * Multi-day event: Apr 14–17 2026 (started before today, ends after today).

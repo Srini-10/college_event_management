@@ -1,7 +1,7 @@
-# BU Events — User Manual & Login Guide
+# Bharathiar University Events — User Manual & Login Guide
 **Bharathiar University, Coimbatore**
 
-Welcome to **BU Events**, Bharathiar University’s all-in-one event management platform. This guide is written for event organizers, faculty, coordinators, volunteers, and management — no technical background is needed.
+Welcome to **Bharathiar University Events**, Bharathiar University’s all-in-one event management platform. This guide is written for event organizers, faculty, coordinators, volunteers, and management — no technical background is needed.
 
 ---
 
@@ -24,7 +24,7 @@ Sign in on the **Login** page using any of the 6 role accounts below. Each accou
 
 ## 2. Quick Start in 3 Steps
 
-1. **Sign In:** Open the application login page, enter an email and password from the table above, and click **Sign in to BU Events**.
+1. **Sign In:** Open the application login page, enter an email and password from the table above, and click **Sign in to Bharathiar University Events**.
 2. **Pick an Event:** You will land on **All Events**. Click any event title (for example, **TECHNOVA 2026**) to open its **Dashboard** and unlock all 15 management modules in the left sidebar.
 3. **Check Notifications:** Click the **Bell** icon in the top-right corner at any time to see pending tasks, guest arrival updates, or budget approval alerts.
 
@@ -33,7 +33,7 @@ Sign in on the **Login** page using any of the 6 role accounts below. Each accou
 ## 3. What Each Section Does (Plain-Language Guide)
 
 ### Overview & Planning
-- **All Events:** Create new events (`New Event`), edit details, or switch between active and draft events (`TECHNOVA 2026`, `INNOTECH 2026`, `BU HackFest 2026`).
+- **All Events:** Create new events (`New Event`), edit details, or switch between active and draft events (`TECHNOVA 2026`, `INNOTECH 2026`, `Bharathiar University HackFest 2026`).
 - **Dashboard:** Live summary showing Total Registered, Checked In, Guests Arrived, Pending Pickups, Budget Used %, Today’s Schedule, and active Alerts.
 
 ### People & Hospitality

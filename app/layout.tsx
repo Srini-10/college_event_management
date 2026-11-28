@@ -8,7 +8,7 @@ import QueryProvider from '@/components/layout/QueryProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'BU Events — Bharathiar University Event Management',
+  title: 'Bharathiar University Events — Event Management',
   description: 'Manage Bharathiar University events end-to-end: registrations, guests, logistics, and more.',
 }
 

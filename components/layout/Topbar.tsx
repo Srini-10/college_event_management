@@ -40,7 +40,7 @@ function getTitle(pathname: string): string {
       return label
     }
   }
-  return 'BU Events'
+  return 'Bharathiar University Events'
 }
 
 export function Topbar({ onMenuClick }: { onMenuClick?: () => void }) {

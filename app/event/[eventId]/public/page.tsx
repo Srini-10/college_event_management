@@ -86,7 +86,7 @@ export default async function PublicEventPage({ params }: { params: { eventId: s
       )}
 
       <footer className="bg-gray-50 py-6 px-6 text-center text-sm text-gray-500">
-        <p>Powered by BU Events — Bharathiar University</p>
+        <p>Powered by Bharathiar University Events</p>
       </footer>
     </div>
   )

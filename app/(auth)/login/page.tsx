@@ -149,7 +149,7 @@ export default function LoginPage() {
             <Building2 className="h-5 w-5 text-white" />
           </div>
           <div>
-            <p className="text-white font-bold text-sm leading-none">BU Events</p>
+            <p className="text-white font-bold text-sm leading-none">Bharathiar University Events</p>
             <p className="text-blue-300/50 text-[10px] tracking-widest uppercase mt-0.5">Management Platform</p>
           </div>
         </div>
@@ -166,7 +166,7 @@ export default function LoginPage() {
               from one platform.
             </h2>
             <p className="text-blue-200/60 text-sm xl:text-base mt-4 leading-relaxed max-w-sm">
-              From guest pickups to live analytics — TECHNOVA 2026 runs on BU Events.
+              From guest pickups to live analytics — TECHNOVA 2026 runs on Bharathiar University Events.
               Built for Bharathiar University, Coimbatore.
             </p>
           </div>
@@ -225,7 +225,7 @@ export default function LoginPage() {
                 <Shield className="h-3 w-3 text-white" />
               </div>
             </div>
-            <h1 className="text-2xl font-extrabold text-white tracking-tight">BU Events</h1>
+            <h1 className="text-2xl font-extrabold text-white tracking-tight">Bharathiar University Events</h1>
             <p className="text-blue-200/55 text-sm mt-1 text-center">
               Bharathiar University
             </p>
@@ -306,7 +306,7 @@ export default function LoginPage() {
                 disabled={loading}
               >
                 {loading && <Loader2 className="h-4 w-4 animate-spin" />}
-                Sign in to BU Events
+                Sign in to Bharathiar University Events
               </Button>
             </form>
 
