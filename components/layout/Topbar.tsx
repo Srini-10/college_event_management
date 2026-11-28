@@ -40,7 +40,7 @@ function getTitle(pathname: string): string {
       return label
     }
   }
-  return 'KSR Events'
+  return 'BU Events'
 }
 
 export function Topbar({ onMenuClick }: { onMenuClick?: () => void }) {

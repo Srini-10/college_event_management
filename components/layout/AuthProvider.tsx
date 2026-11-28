@@ -96,7 +96,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
           {/* Brand */}
           <div className="text-center">
-            <p className="text-white font-extrabold text-lg tracking-tight">KSR Events</p>
+            <p className="text-white font-extrabold text-lg tracking-tight">BU Events</p>
             <p className="text-blue-200/50 text-xs mt-0.5">Loading your workspace…</p>
           </div>
 

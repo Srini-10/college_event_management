@@ -149,7 +149,7 @@ export default function LoginPage() {
             <Building2 className="h-5 w-5 text-white" />
           </div>
           <div>
-            <p className="text-white font-bold text-sm leading-none">KSR Events</p>
+            <p className="text-white font-bold text-sm leading-none">BU Events</p>
             <p className="text-blue-300/50 text-[10px] tracking-widest uppercase mt-0.5">Management Platform</p>
           </div>
         </div>
@@ -162,12 +162,12 @@ export default function LoginPage() {
             </p>
             <h2 className="text-3xl xl:text-4xl font-extrabold text-white leading-tight tracking-tight">
               Manage every detail of<br />
-              <span className="text-orange-400">KSR College events</span><br />
+              <span className="text-orange-400">Bharathiar University events</span><br />
               from one platform.
             </h2>
             <p className="text-blue-200/60 text-sm xl:text-base mt-4 leading-relaxed max-w-sm">
-              From guest pickups to live analytics — TECHNOVA 2026 runs on KSR Events.
-              Built for K.S. Rangasamy College of Technology, Tiruchengode.
+              From guest pickups to live analytics — TECHNOVA 2026 runs on BU Events.
+              Built for Bharathiar University, Coimbatore.
             </p>
           </div>
 
@@ -204,7 +204,7 @@ export default function LoginPage() {
 
         {/* Footer */}
         <p className="text-blue-200/25 text-xs">
-          © 2026 K.S. Rangasamy College of Technology, Tiruchengode, Tamil Nadu
+          © 2026 Bharathiar University, Coimbatore, Tamil Nadu
         </p>
       </div>
 
@@ -225,9 +225,9 @@ export default function LoginPage() {
                 <Shield className="h-3 w-3 text-white" />
               </div>
             </div>
-            <h1 className="text-2xl font-extrabold text-white tracking-tight">KSR Events</h1>
+            <h1 className="text-2xl font-extrabold text-white tracking-tight">BU Events</h1>
             <p className="text-blue-200/55 text-sm mt-1 text-center">
-              K.S. Rangasamy College of Technology
+              Bharathiar University
             </p>
           </div>
 
@@ -253,7 +253,7 @@ export default function LoginPage() {
                 <Input
                   id="email"
                   type="email"
-                  placeholder="you@ksr.edu.in"
+                  placeholder="you@b-u.ac.in"
                   autoComplete="email"
                   className="border-[#dae3ff] bg-[#f4f7ff] text-[#0c1a6e] placeholder:text-gray-400 focus:border-[#1e3a8a] focus:bg-white transition-colors h-11"
                   {...register('email')}
@@ -306,7 +306,7 @@ export default function LoginPage() {
                 disabled={loading}
               >
                 {loading && <Loader2 className="h-4 w-4 animate-spin" />}
-                Sign in to KSR Events
+                Sign in to BU Events
               </Button>
             </form>
 
@@ -348,7 +348,7 @@ export default function LoginPage() {
           </div>
 
           <p className="text-center text-[11px] text-blue-200/25 mt-4 lg:hidden">
-            © 2026 K.S. Rangasamy College of Technology, Tiruchengode
+            © 2026 Bharathiar University, Coimbatore
           </p>
         </div>
       </div>

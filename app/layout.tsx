@@ -8,8 +8,8 @@ import QueryProvider from '@/components/layout/QueryProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'EventPro — College Event Management',
-  description: 'Manage college events end-to-end: registrations, guests, logistics, and more.',
+  title: 'BU Events — Bharathiar University Event Management',
+  description: 'Manage Bharathiar University events end-to-end: registrations, guests, logistics, and more.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

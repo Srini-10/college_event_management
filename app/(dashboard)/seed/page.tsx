@@ -51,7 +51,7 @@ export default function SeedPage() {
             TECHNOVA 2026 – National Level Technical Symposium
           </CardTitle>
           <CardDescription>
-            KSR College of Engineering, Tiruchengode, Namakkal · Apr 14–17 2026 (active) · 45 registrations · 10 guests · 22 schedule slots · 25 budget items · 10 vendors · 12 travel records · 4 checklists · 20 certificates · 12 feedback · 20 media files
+            Bharathiar University, Coimbatore, Tamil Nadu · Apr 14–17 2026 (active) · 45 registrations · 10 guests · 22 schedule slots · 25 budget items · 10 vendors · 12 travel records · 4 checklists · 20 certificates · 12 feedback · 20 media files
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">

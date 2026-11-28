@@ -2,8 +2,8 @@
  * Seed script — populates demo data for
  * "TECHNOVA 2026 – National Level Technical Symposium"
  *
- * Hosted by: KSR College of Engineering (KSRCE), Tiruchengode,
- *            Namakkal District, Tamil Nadu – 637 215
+ * Hosted by: Bharathiar University (BU), Maruthamalai Road,
+ *            Coimbatore, Tamil Nadu – 641 046
  *
  * Multi-day event: Apr 14–17 2026 (started before today, ends after today).
  * Day 1 (Apr 14) — completed  |  Day 2 (Apr 15) — completed
@@ -30,10 +30,10 @@ export async function seed(userUid?: string): Promise<{ eventId: string; logs: S
   const eventRef = await addDoc(collection(db, 'events'), {
     title: 'TECHNOVA 2026 – National Level Technical Symposium',
     description:
-      'A flagship 4-day national technical symposium organised by KSR College of Engineering, Tiruchengode. TECHNOVA 2026 brings together researchers, industry veterans, and students from across India to explore frontiers in AI/ML, embedded systems, power electronics, structural engineering, and emerging technologies. Over 400 participants from 50+ institutions across Tamil Nadu, Karnataka, and Andhra Pradesh.',
+      'A flagship 4-day national technical symposium organised by Bharathiar University, Coimbatore. TECHNOVA 2026 brings together researchers, industry veterans, and students from across India to explore frontiers in AI/ML, embedded systems, power electronics, structural engineering, and emerging technologies. Over 400 participants from 50+ institutions across Tamil Nadu, Karnataka, and Andhra Pradesh.',
     date: '2026-04-14',
-    venue: 'KSR College of Engineering, Thokkavadi, Tiruchengode, Namakkal – 637 215',
-    collegeName: 'KSR College of Engineering',
+    venue: 'Bharathiar University, Maruthamalai Road, Coimbatore – 641 046',
+    collegeName: 'Bharathiar University',
     status: 'active',
     createdBy: userUid || 'seed-admin',
     themeColor: '#1e3a8a',

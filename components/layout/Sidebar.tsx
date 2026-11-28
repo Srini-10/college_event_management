@@ -132,7 +132,7 @@ export function Sidebar({ eventId, onClose }: SidebarProps) {
               <span className="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-green-400 ring-2 ring-[#0c1a6e]" />
             </div>
             <div className="min-w-0">
-              <p className="text-white font-bold text-sm leading-none tracking-wide">KSR Events</p>
+              <p className="text-white font-bold text-sm leading-none tracking-wide">BU Events</p>
               <p className="text-blue-300/50 text-[10px] font-medium tracking-widest uppercase mt-0.5">Management Platform</p>
             </div>
           </Link>

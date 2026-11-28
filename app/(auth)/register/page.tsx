@@ -26,7 +26,7 @@ export default function RegisterPage() {
     setLoading(true)
     try {
       await registerWithEmail(data.email, data.password, data.displayName)
-      toast.success('Account created! Welcome to KSR Events.')
+      toast.success('Account created! Welcome to BU Events.')
       router.replace('/events')
     } catch (err: any) {
       toast.error(err.message || 'Registration failed')
@@ -65,8 +65,8 @@ export default function RegisterPage() {
           >
             <Building2 className="h-8 w-8 text-white" />
           </div>
-          <h1 className="text-2xl font-extrabold text-white tracking-tight">KSR Events</h1>
-          <p className="text-blue-200/55 text-sm mt-1">K.S. Rangasamy College of Technology</p>
+          <h1 className="text-2xl font-extrabold text-white tracking-tight">BU Events</h1>
+          <p className="text-blue-200/55 text-sm mt-1">Bharathiar University</p>
         </div>
 
         {/* Card */}
@@ -105,7 +105,7 @@ export default function RegisterPage() {
               <Input
                 id="email"
                 type="email"
-                placeholder="you@ksr.edu.in"
+                placeholder="you@b-u.ac.in"
                 autoComplete="email"
                 className="border-[#dae3ff] bg-[#f4f7ff] text-[#0c1a6e] placeholder:text-gray-400 focus:border-[#1e3a8a] focus:bg-white transition-colors h-11"
                 {...register('email')}
@@ -182,7 +182,7 @@ export default function RegisterPage() {
         </div>
 
         <p className="text-center text-[11px] text-blue-200/25 mt-4">
-          © 2026 K.S. Rangasamy College of Technology, Tiruchengode
+          © 2026 Bharathiar University, Coimbatore
         </p>
       </div>
     </div>

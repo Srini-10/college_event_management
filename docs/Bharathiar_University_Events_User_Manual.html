@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BU Events — User Manual &amp; Login Guide | Bharathiar University</title>
+  <style>
+    :root {
+      --navy: #0c1a6e;
+      --navy-mid: #1e3a8a;
+      --orange: #f97316;
+      --orange-dark: #ea580c;
+      --bg: #f4f7ff;
+      --card: #ffffff;
+      --border: #dae3ff;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .topbar {
+      background: linear-gradient(135deg, #060f3a 0%, #0c1a6e 55%, #1e3a8a 100%);
+      color: #fff;
+      padding: 40px 24px;
+      border-bottom: 4px solid var(--orange);
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+    .badge-pill {
+      display: inline-block;
+      background: rgba(249, 115, 22, 0.2);
+      border: 1px solid rgba(249, 115, 22, 0.5);
+      color: #fdba74;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.2; }
+    .subtitle { margin: 0; color: #cbd5e1; font-size: 16px; max-width: 680px; }
+    .print-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .btn-print {
+      background: var(--orange);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .btn-print:hover { background: var(--orange-dark); }
+    main { padding: 32px 24px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 16px rgba(30, 58, 138, 0.05);
+    }
+    h2 {
+      margin: 0 0 14px;
+      color: var(--navy);
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .accent-bar {
+      width: 5px;
+      height: 22px;
+      background: var(--orange);
+      border-radius: 4px;
+      display: inline-block;
+    }
+    h3 { margin: 18px 0 8px; color: var(--navy-mid); font-size: 16px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: #eef3ff;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    tr:last-child td { border-bottom: none; }
+    code {
+      background: #eef3ff;
+      color: var(--navy);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .role-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .r-super { background: #fee2e2; color: #991b1b; }
+    .r-event { background: #f3e8ff; color: #6b21a8; }
+    .r-quad  { background: #dbeafe; color: #1e40af; }
+    .r-vol   { background: #dcfce7; color: #166534; }
+    .r-guest { background: #fef3c7; color: #92400e; }
+    .r-view  { background: #f1f5f9; color: #334155; }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .step-box {
+      background: #f8faff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--navy-mid);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .module-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: #fff;
+    }
+    .module-box strong { color: var(--navy); display: block; margin-bottom: 4px; }
+    .tip {
+      background: #fff7ed;
+      border-left: 4px solid var(--orange);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 14px;
+      font-size: 14px;
+      color: #7c2d12;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+      padding: 20px;
+    }
+    @media print {
+      body { background: #fff; }
+      .print-bar { display: none; }
+      .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="badge-pill">Bharathiar University · Client &amp; Management Guide</div>
+      <h1>BU Events — User Manual &amp; Login Credentials</h1>
+      <p class="subtitle">
+        A simple, non-technical guide to signing in, managing university events, tracking VIP guests,
+        monitoring budgets, and running live event-day operations.
+      </p>
+      <div class="print-bar">
+        <button class="btn-print" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2><span class="accent-bar"></span>1. Login Credentials (All 6 Roles)</h2>
+      <p>
+        Use any of the accounts below on the <strong>Sign In</strong> screen. Each account has a different access
+        level and comes pre-loaded with sample notifications and event data for demonstration.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Role</th>
+            <th>Display Name</th>
+            <th>Email</th>
+            <th>Password</th>
+            <th>What This Login Can Do</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="role-tag r-super">Super Admin</span></td>
+            <td>Dr. Anbalagan M.</td>
+            <td><code>superadmin@ksrevents.com</code></td>
+            <td><code>SuperAdmin@2026</code></td>
+            <td>Full system access across all events, budget approvals, and assigning user roles in <strong>Settings</strong>.</td>
+          </tr>
+          <tr>
+            <td><span class="role-tag r-event">Event Admin</span></td>
+            <td>Dr. Senthilkumar P.</td>
+            <td><code>eventadmin@ksrevents.com</code></td>
+            <td><code>EventAdmin@2026</code></td>
+            <td>Creates &amp; manages events, registrations, schedules, certificates, feedback, and vendors.</td>
+          </tr>
+          <tr>
+            <td><span class="role-tag r-quad">Zone Coordinator</span></td>
+            <td>Murugan S.</td>
+            <td><code>coordinator@ksrevents.com</code></td>
+            <td><code>Coordinator@2026</code></td>
+            <td>Manages assigned zones, stage logistics, checklists, and team members.</td>
+          </tr>
+          <tr>
+            <td><span class="role-tag r-vol">Volunteer</span></td>
+            <td>Anbu R.</td>
+            <td><code>volunteer@ksrevents.com</code></td>
+            <td><code>Volunteer@2026</code></td>
+            <td>Handles registration desk check-ins, QR badge printing, and daily checklist tasks.</td>
+          </tr>
+          <tr>
+            <td><span class="role-tag r-guest">Guest Coordinator</span></td>
+            <td>Divya K.</td>
+            <td><code>guestcoord@ksrevents.com</code></td>
+            <td><code>GuestCoord@2026</code></td>
+            <td>Manages VIP arrivals, hotel stays, dietary preferences, pickups, and gift handovers.</td>
+          </tr>
+          <tr>
+            <td><span class="role-tag r-view">Viewer</span></td>
+            <td>Priya D.</td>
+            <td><code>viewer@ksrevents.com</code></td>
+            <td><code>Viewer@2026</code></td>
+            <td>Read-only view of dashboards, schedules, analytics, feedback, and photo gallery.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="tip">
+        <strong>Note for Management:</strong> Any new user who signs up using <em>Sign up free</em> starts as a
+        <strong>Viewer</strong> by default. A <strong>Super Admin</strong> can upgrade their role anytime under
+        <strong>Settings → Users &amp; Roles</strong>.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="accent-bar"></span>2. Getting Started in 3 Easy Steps</h2>
+      <div class="steps">
+        <div class="step-box">
+          <div class="step-num">1</div>
+          <h3>Sign In</h3>
+          <p>Open the BU Events login page, enter an email and password from the table above, and click <strong>Sign in to BU Events</strong>.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">2</div>
+          <h3>Select an Event</h3>
+          <p>On the <strong>All Events</strong> screen, click any event (e.g., <strong>TECHNOVA 2026</strong> or <strong>INNOTECH 2026</strong>) to open its Dashboard and sidebar modules.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">3</div>
+          <h3>Check Notifications</h3>
+          <p>Click the <strong>Bell</strong> icon at the top right to see unread alerts, pending approvals, and arrival reminders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="accent-bar"></span>3. Guide to Every Module</h2>
+      <div class="grid-2">
+        <div class="module-box">
+          <strong>Dashboard &amp; All Events</strong>
+          <p>See live counts of registrations, check-ins, arrived guests, pending pickups, budget usage, today’s schedule, and urgent alerts.</p>
+        </div>
+        <div class="module-box">
+          <strong>Registrations &amp; QR Badges</strong>
+          <p>Add or import participants (CSV/Excel), track payment status, generate QR badges, and scan attendees in at the gate.</p>
+        </div>
+        <div class="module-box">
+          <strong>Guests &amp; Travel</strong>
+          <p>Track VIP flights/trains, assign pickup drivers, manage hotel room numbers, dietary preferences, and shawl/memento handovers.</p>
+        </div>
+        <div class="module-box">
+          <strong>Schedule &amp; Stage Logistics</strong>
+          <p>Manage multi-day session timings, speakers, halls, live session status, microphones, projectors, LED walls, and safety gear.</p>
+        </div>
+        <div class="module-box">
+          <strong>Budget &amp; Vendors</strong>
+          <p>Track estimated vs. actual expenses, approve/reject pending requests, export Excel reports, and monitor vendor advance/balance dues.</p>
+        </div>
+        <div class="module-box">
+          <strong>Coordinators &amp; Checklists</strong>
+          <p>Assign zone leaders, shift hours, and team members; track pre-event, event-day, and post-event tasks to completion.</p>
+        </div>
+        <div class="module-box">
+          <strong>Announcements &amp; Certificates</strong>
+          <p>Schedule or send announcements to attendees/staff, and issue digital certificates individually or in bulk to checked-in attendees.</p>
+        </div>
+        <div class="module-box">
+          <strong>Feedback, Analytics &amp; Media</strong>
+          <p>Share public feedback links, review star ratings, inspect live charts, and browse event photos organized by album.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="accent-bar"></span>4. Public Pages (No Login Required)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Page</th>
+            <th>URL Path</th>
+            <th>Who Uses It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>QR Check-in Portal</strong></td>
+            <td><code>/checkin</code></td>
+            <td>Gate volunteers checking in attendees on any phone or tablet.</td>
+          </tr>
+          <tr>
+            <td><strong>Public Event Schedule</strong></td>
+            <td><code>/event/&lt;eventId&gt;/public</code></td>
+            <td>Students, speakers, and guests viewing event details and timings.</td>
+          </tr>
+          <tr>
+            <td><strong>Public Feedback Form</strong></td>
+            <td><code>/feedback/&lt;eventId&gt;/submit</code></td>
+            <td>Attendees submitting ratings and testimonials after sessions.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2><span class="accent-bar"></span>5. Recommended 5-Minute Client Demo Walkthrough</h2>
+      <p>Follow this order when presenting to the Bharathiar University management team:</p>
+      <ol style="color: var(--muted); padding-left: 20px; margin: 0;">
+        <li>Sign in as <strong>Super Admin</strong> (<code>superadmin@ksrevents.com</code>) → open <strong>TECHNOVA 2026</strong> → show the live Dashboard, approve a pending expense in <strong>Budget</strong>, and show role controls in <strong>Settings</strong>.</li>
+        <li>Switch to <strong>Guest Coordinator</strong> (<code>guestcoord@ksrevents.com</code>) → open <strong>Notifications</strong> → jump to <strong>Guests</strong> &amp; <strong>Travel</strong> to demonstrate VIP pickup &amp; hotel tracking.</li>
+        <li>Switch to <strong>Volunteer</strong> (<code>volunteer@ksrevents.com</code>) → show <strong>Checklists</strong>, <strong>Registrations</strong>, and <strong>Badges</strong>.</li>
+        <li>Switch to <strong>Viewer</strong> (<code>viewer@ksrevents.com</code>) → show <strong>Analytics</strong>, <strong>Feedback</strong>, and <strong>Media</strong> for executive reporting.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Bharathiar University, Coimbatore · BU Events Management Platform
+  </footer>
+</body>
+</html>
